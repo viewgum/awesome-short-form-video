@@ -84,9 +84,11 @@ Model weights can carry a different license from the code, so check both before 
 
 - [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) - MCP server that drives DaVinci Resolve Studio through its scripting API: editing, media, render setup and grading.
 - [HyperFrames skills](https://github.com/heygen-com/hyperframes/tree/main/skills) - Agent skills for writing, previewing and rendering HyperFrames videos from Claude Code, Codex, Cursor or Gemini CLI.
+- [In this town story skill](https://github.com/viewgum/in-this-town-story-skill) - Agent skill that writes In this town story scripts to measured beats, with a pace and line checker (by the maintainers).
 - [Kinocut](https://github.com/KyaniteLabs/kinocut) - Local MCP server and CLI that gives agents checked FFmpeg editing tools, quality gates and an edit record.
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - Connects Blender to MCP clients so an agent can create and change 3D scenes, objects and materials.
 - [Remotion skills](https://github.com/remotion-dev/skills) - Remotion's agent skills for creating, previewing and rendering projects, including captions and map animations.
+- [Rules horror story skill](https://github.com/viewgum/rules-horror-story-skill) - Agent skill that writes rules horror story scripts on a one-minute template, with a script checker (by the maintainers).
 - [ViewGum short-form specs skill](https://github.com/viewgum/skills/tree/main/skills/short-form-specs) - Agent skill with the four apps' 9:16 ad-placement safe zones, length limits and caption limits (by the maintainers).
 - [YouTube MCP Server](https://github.com/ZubeidHendricks/youtube-mcp-server) - Retrieves video, channel and playlist metadata through the YouTube Data API and available transcripts through youtube-transcript.
 
@@ -96,6 +98,7 @@ Model weights can carry a different license from the code, so check both before 
 - [Instagram Reels ad specs](https://www.facebook.com/business/ads-guide/update/video/instagram-reels) - Meta's file type, ratio, codec and length guidance for video on Instagram Reels.
 - [Instagram Reels guide](https://about.instagram.com/features/reels) - Instagram's guide to recording and editing Reels up to 20 minutes long.
 - [Meta text overlays and safe zones](https://www.facebook.com/business/help/980593475366490) - Meta's guidance on keeping text clear of the app interface in Stories and Reels.
+- [Safe zones extension](https://github.com/viewgum/safe-zones-extension) - Browser extension that shades what TikTok, Reels, Shorts and Facebook Reels cover on a vertical video (by the maintainers).
 - [short-form-video-specs](https://github.com/viewgum/short-form-video-specs) - Pixel measurements and PNG templates for four apps' 9:16 ad-placement safe zones (by the maintainers).
 - [TikTok in-feed ad specs](https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads) - TikTok's ratio, resolution, file type, length and caption limits for in-feed video.
 - [YouTube Shorts help](https://support.google.com/youtube/answer/10059070?hl=en) - YouTube's guide to making and uploading Shorts.
