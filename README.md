@@ -2,6 +2,8 @@
 
 Vertical short video for TikTok, YouTube Shorts, Instagram Reels and Facebook Reels, made with code, command-line tools or agents.
 
+Made by [ViewGum](https://viewgum.com), a short-form video maker. Entries by the maintainers are marked.
+
 ## Contents
 
 - [Rendering video from code](#rendering-video-from-code)
@@ -141,5 +143,3 @@ Read the [contribution guidelines](CONTRIBUTING.md) before you open a pull reque
 ## Footnotes
 
 Every link was checked on 2026-11-19 (data/checked-2026-11-19.json) or, for a later entry, on the day it was added, and every GitHub repository was active within the 12 months before that day. A monthly job checks them again.
-
-Maintained by [ViewGum](https://viewgum.com), a short-form video maker. Entries by the maintainers are marked.
