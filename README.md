@@ -85,6 +85,7 @@ Model weights can carry a different license from the code, so check both before 
 ## Agent skills and MCP servers
 
 - [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) - MCP server that drives DaVinci Resolve Studio through its scripting API: editing, media, render setup and grading.
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) - MCP server that turns long videos into captioned vertical shorts, with the AI picking the moments. MIT licence.
 - [HyperFrames skills](https://github.com/heygen-com/hyperframes/tree/main/skills) - Agent skills for writing, previewing and rendering HyperFrames videos from Claude Code, Codex, Cursor or Gemini CLI.
 - [In this town story skill](https://github.com/viewgum/in-this-town-story-skill) - Agent skill that writes In this town story scripts to measured beats, with a pace and line checker (by the maintainers).
 - [Kinocut](https://github.com/KyaniteLabs/kinocut) - Local MCP server and CLI that gives agents checked FFmpeg editing tools, quality gates and an edit record.
@@ -92,6 +93,7 @@ Model weights can carry a different license from the code, so check both before 
 - [Quiz shorts skill](https://github.com/viewgum/quiz-shorts-skill) - Agent skill that writes quiz shorts with three answers, a timer and a sourced reveal, with a quiz checker (by the maintainers).
 - [Remotion skills](https://github.com/remotion-dev/skills) - Remotion's agent skills for creating, previewing and rendering projects, including captions and map animations.
 - [Rules horror story skill](https://github.com/viewgum/rules-horror-story-skill) - Agent skill that writes rules horror story scripts on a one-minute template, with a script checker (by the maintainers).
+- [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) - MCP server that renders TikTok and Instagram photo slideshows from slides your AI writes. MIT licence.
 - [Stickman history video skill](https://github.com/viewgum/stickman-history-video-skill) - Agent skill that writes stickman history scripts with a scene plan and a sourced claims list, with a checker (by the maintainers).
 - [ViewGum short-form specs skill](https://github.com/viewgum/skills/tree/main/skills/short-form-specs) - Agent skill with the four apps' 9:16 ad-placement safe zones, length limits and caption limits (by the maintainers).
 - [YouTube MCP Server](https://github.com/ZubeidHendricks/youtube-mcp-server) - Retrieves video, channel and playlist metadata through the YouTube Data API and available transcripts through youtube-transcript.
