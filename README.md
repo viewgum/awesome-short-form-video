@@ -43,6 +43,7 @@ Made by [ViewGum](https://viewgum.com), a short-form video maker. Entries by the
 ## Clipping and pipelines
 
 - [FunClip](https://github.com/modelscope/FunClip) - Local clipping tool that transcribes with FunASR and cuts by text, speaker or LLM picks; Chinese first.
+- [K-Shorts Studio](https://github.com/lsszz2100/kshorts-studio) - Windows desktop app that turns one topic into a scripted, Korean-voiced, subtitled 9:16 short.
 - [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - Makes a short from a topic: script, stock footage, voiceover, subtitles and music.
 - [OpenShorts](https://github.com/mutonby/openshorts) - Self-hostable app that finds moments in long videos, reframes them to 9:16 and adds captions.
 
